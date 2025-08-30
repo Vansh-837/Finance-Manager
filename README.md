@@ -24,8 +24,8 @@ An intelligent AI-powered personal finance assistant built with FastAPI that hel
 
 1. **Clone the repository**
    ```bash
-   git clone https://gitlab.multiqos.com/demo-multiqos/finance-bot.git
-   cd finance-bot
+   git clone
+
    ```
 
 2. **Install dependencies**
