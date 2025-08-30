@@ -1,0 +1,15 @@
+
++-----------------+------------------------+------+-----+-------------------+-------------------+
+| Field           | Type                   | Null | Key | Default           | Extra             |
++-----------------+------------------------+------+-----+-------------------+-------------------+
+| ID              | int                    | NO   | PRI | NULL              | auto_increment    |
+| UserID          | varchar(100)           | YES  |     | NULL              |                   |
+| Type            | enum('credit','debit') | YES  |     | NULL              |                   |
+| amount          | int                    | YES  |     | NULL              |                   |
+| Category        | varchar(100)           | YES  |     | NULL              |                   |
+| Subcategory     | varchar(100)           | YES  |     | NULL              |                   |
+| TransactionDate | date                   | YES  |     | NULL              |                   |
+| CreatedAt       | timestamp              | YES  |     | CURRENT_TIMESTAMP | DEFAULT_GENERATED |
+| Message         | varchar(255)           | YES  |     | NULL              |                   |
++-----------------+------------------------+------+-----+-------------------+-------------------+
+
